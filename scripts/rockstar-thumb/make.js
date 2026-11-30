@@ -36,4 +36,27 @@ const cover=`<style>${css(1080,1920)}</style><div class="rays"></div><div class=
 <div class="top" style="left:66px;top:600px;font-size:140px">34 GTA 6 DEVS</div>
 <div class="hit" style="left:60px;top:790px;font-size:200px;padding:8px 28px 16px">FIRED</div>
 <div class="age" style="left:600px;top:1000px;font-size:76px;padding:6px 20px 12px">LEAKERS?</div>`;
-(async()=>{const b=await chromium.launch();for(const [n,h,W,H] of [['yt',yt,1280,720],['cover',cover,1080,1920]]){require('fs').writeFileSync(n+'.html','<!doctype html><meta charset=utf8><body>'+h);const p=await b.newPage({viewport:{width:W,height:H}});await p.goto('file://'+path.resolve(n+'.html'));await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(400);await p.screenshot({path:n+'.jpg',type:'jpeg',quality:93});}await b.close()})();
+
+const gavel = (w) => `<svg viewBox="-160 -160 320 320" width="${w}"><g transform="rotate(-30)"><rect x="-20" y="-14" width="190" height="28" rx="10" fill="#6b4220"/><rect x="-80" y="-70" width="100" height="140" rx="16" fill="#4a2c12"/><rect x="-80" y="-70" width="100" height="24" fill="#7a5028"/><rect x="-80" y="46" width="100" height="24" fill="#7a5028"/></g><rect x="-120" y="100" width="200" height="40" rx="8" fill="#5a3a1e"/></svg>`;
+const chat = (w) => `<svg viewBox="0 0 320 300" width="${w}"><rect width="320" height="300" rx="14" fill="#313338"/><rect width="320" height="50" rx="14" fill="#232428"/><image href="discord.svg" x="14" y="10" width="30" height="30"/><text x="54" y="34" font-family="Anton" font-size="26" fill="#fff"># room-c</text>${[0,1,2].map(i=>`<circle cx="36" cy="${92+i*70}" r="18" fill="${['#5865F2','#3ba55d','#ed4245'][i]}"/><rect x="66" y="${80+i*70}" width="${200-i*40}" height="12" rx="6" fill="#dbdee1"/><rect x="66" y="${100+i*70}" width="${150-i*30}" height="10" rx="5" fill="#80848e"/>`).join('')}<rect x="10" y="226" width="300" height="60" fill="#f0b23233" stroke="#f0b232" stroke-width="3"/><text x="160" y="266" text-anchor="middle" font-family="Anton" font-size="30" fill="#f0b232">🔒 GTA 6 SECRETS?</text></svg>`;
+const ytB=`<style>${css(1280,720)}</style><div class="rays"></div><div class="glow" style="left:620px;top:-60px;width:820px;height:820px"></div>
+<div class="ring" style="left:850px;top:250px;width:400px;height:400px">${gavel(300)}</div>
+<div class="st" style="left:690px;top:330px;width:270px;transform:rotate(-6deg)">${dev}</div>
+<div class="vig"></div>
+<img class="logo" src="gta6.png" style="left:50px;top:24px;width:300px">
+<img class="logo" src="rockstar.svg" style="left:380px;top:50px;width:170px">
+<div class="age" style="left:960px;top:190px;font-size:58px;padding:6px 18px 10px">VERDICT?</div>
+<div class="top" style="left:56px;top:315px;font-size:108px">LEAKERS... OR</div>
+<div class="hit" style="left:50px;top:460px;font-size:160px;padding:6px 26px 14px">UNION?</div>
+<img class="onion" src="onion.png" style="right:26px;top:22px;width:104px">`;
+const ytC=`<style>${css(1280,720)}</style><div class="rays"></div><div class="glow" style="left:620px;top:-60px;width:820px;height:820px"></div>
+<div class="ring" style="left:850px;top:250px;width:400px;height:400px">${chat(290)}</div>
+<div class="st" style="left:690px;top:330px;width:270px;transform:rotate(-6deg)">${dev}</div>
+<div class="vig"></div>
+<img class="logo" src="gta6.png" style="left:50px;top:24px;width:300px">
+<img class="logo" src="rockstar.svg" style="left:380px;top:50px;width:170px">
+<div class="age" style="left:960px;top:190px;font-size:58px;padding:6px 18px 10px">34 FIRED</div>
+<div class="top" style="left:56px;top:305px;font-size:116px">FIRED OVER A</div>
+<div class="hit" style="left:50px;top:460px;font-size:170px;padding:6px 26px 14px">DISCORD</div>
+<img class="onion" src="onion.png" style="right:26px;top:22px;width:104px">`;
+(async()=>{const b=await chromium.launch();for(const [n,h,W,H] of [['yt',yt,1280,720],['cover',cover,1080,1920],['yt-B',ytB,1280,720],['yt-C',ytC,1280,720]]){require('fs').writeFileSync(n+'.html','<!doctype html><meta charset=utf8><body>'+h);const p=await b.newPage({viewport:{width:W,height:H}});await p.goto('file://'+path.resolve(n+'.html'));await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(400);await p.screenshot({path:n+'.jpg',type:'jpeg',quality:93});}await b.close()})();
