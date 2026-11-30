@@ -27,6 +27,7 @@ import { ONE_WEEK_FRAMES, OneWeekHacked, oneWeekSchema } from "./shorts/OneWeekH
 import { PC_PORT_FRAMES, GTA6PcPort, pcPortSchema } from "./shorts/GTA6PcPort";
 import { PHOTO_BAN_FRAMES, GTA6PhotoBan, photoBanSchema } from "./shorts/GTA6PhotoBan";
 import { BAN_PART2_FRAMES, GTA6BanPart2, banPart2Schema } from "./shorts/GTA6BanPart2";
+import { ROCKSTAR_LEAKERS_FRAMES, RockstarLeakers, rockstarLeakersSchema } from "./longform/rockstar/RockstarLeakers";
 import { SHORT_CYBERLEAK_FRAMES, ShortCyberleak, shortCyberleakSchema } from "./shorts/ShortCyberleak";
 import { SHORT_H, SHORT_LAPSUS1_FRAMES, SHORT_W, ShortLapsus1, shortLapsus1Schema } from "./shorts/ShortLapsus1";
 import { Thumbnail, ThumbnailAlphaBayBright, ThumbnailLapsus, ThumbnailLapsusB, ThumbnailLapsusBright, ThumbnailLapsusC, ThumbnailSilkRoadBright, VerticalCover, VerticalCoverAlphaBay, VerticalCoverLapsus, thumbnailSchema } from "./video2/Thumbnail";
@@ -321,6 +322,16 @@ export const RemotionRoot: React.FC = () => {
         height={SHORT_H}
         fps={VIDEO.fps}
         durationInFrames={PHOTO_BAN_FRAMES}
+      />
+      <Composition
+        id="Rockstar-Leakers-YT"
+        component={RockstarLeakers}
+        schema={rockstarLeakersSchema}
+        defaultProps={{ showCaptions: true }}
+        width={VIDEO.width}
+        height={VIDEO.height}
+        fps={VIDEO.fps}
+        durationInFrames={ROCKSTAR_LEAKERS_FRAMES}
       />
       <Composition
         id="GTA6-Ban-Part2"
