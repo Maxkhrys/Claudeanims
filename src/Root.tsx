@@ -26,6 +26,7 @@ import { AI_BANK_FRAMES, AiBankHeist, aiBankSchema } from "./shorts/AiBankHeist"
 import { ONE_WEEK_FRAMES, OneWeekHacked, oneWeekSchema } from "./shorts/OneWeekHacked";
 import { PC_PORT_FRAMES, GTA6PcPort, pcPortSchema } from "./shorts/GTA6PcPort";
 import { PHOTO_BAN_FRAMES, GTA6PhotoBan, photoBanSchema } from "./shorts/GTA6PhotoBan";
+import { BAN_PART2_FRAMES, GTA6BanPart2, banPart2Schema } from "./shorts/GTA6BanPart2";
 import { SHORT_CYBERLEAK_FRAMES, ShortCyberleak, shortCyberleakSchema } from "./shorts/ShortCyberleak";
 import { SHORT_H, SHORT_LAPSUS1_FRAMES, SHORT_W, ShortLapsus1, shortLapsus1Schema } from "./shorts/ShortLapsus1";
 import { Thumbnail, ThumbnailAlphaBayBright, ThumbnailLapsus, ThumbnailLapsusB, ThumbnailLapsusBright, ThumbnailLapsusC, ThumbnailSilkRoadBright, VerticalCover, VerticalCoverAlphaBay, VerticalCoverLapsus, thumbnailSchema } from "./video2/Thumbnail";
@@ -320,6 +321,16 @@ export const RemotionRoot: React.FC = () => {
         height={SHORT_H}
         fps={VIDEO.fps}
         durationInFrames={PHOTO_BAN_FRAMES}
+      />
+      <Composition
+        id="GTA6-Ban-Part2"
+        component={GTA6BanPart2}
+        schema={banPart2Schema}
+        defaultProps={{ showCaptions: true }}
+        width={SHORT_W}
+        height={SHORT_H}
+        fps={VIDEO.fps}
+        durationInFrames={BAN_PART2_FRAMES}
       />
       <Composition
         id="Judge-GTA6-YT"

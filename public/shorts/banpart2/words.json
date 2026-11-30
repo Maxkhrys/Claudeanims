@@ -1,0 +1,431 @@
+{
+ "clip": "shorts/gta6-ban-part2",
+ "model": "sherpa-zipformer-en + script align",
+ "words": [
+  {
+   "text": "First",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "text": "it",
+   "start": 0.24,
+   "end": 0.4
+  },
+  {
+   "text": "was",
+   "start": 0.4,
+   "end": 0.56
+  },
+  {
+   "text": "PlayStation...",
+   "start": 0.56,
+   "end": 1.36
+  },
+  {
+   "text": "Now",
+   "start": 1.36,
+   "end": 1.76
+  },
+  {
+   "text": "YouTube",
+   "start": 1.76,
+   "end": 2.4
+  },
+  {
+   "text": "is",
+   "start": 2.4,
+   "end": 2.56
+  },
+  {
+   "text": "punishing",
+   "start": 2.56,
+   "end": 3.04
+  },
+  {
+   "text": "people",
+   "start": 3.04,
+   "end": 3.32
+  },
+  {
+   "text": "for",
+   "start": 3.32,
+   "end": 3.52
+  },
+  {
+   "text": "playing",
+   "start": 3.52,
+   "end": 3.92
+  },
+  {
+   "text": "GTA",
+   "start": 3.92,
+   "end": 4.32
+  },
+  {
+   "text": "6.",
+   "start": 4.32,
+   "end": 4.84
+  },
+  {
+   "text": "On",
+   "start": 4.84,
+   "end": 5.08
+  },
+  {
+   "text": "launch",
+   "start": 5.08,
+   "end": 5.48
+  },
+  {
+   "text": "day,",
+   "start": 5.48,
+   "end": 5.72
+  },
+  {
+   "text": "one",
+   "start": 5.72,
+   "end": 5.92
+  },
+  {
+   "text": "streamer",
+   "start": 5.92,
+   "end": 6.4
+  },
+  {
+   "text": "covered",
+   "start": 6.4,
+   "end": 6.72
+  },
+  {
+   "text": "up",
+   "start": 6.72,
+   "end": 6.84
+  },
+  {
+   "text": "the",
+   "start": 6.84,
+   "end": 6.92
+  },
+  {
+   "text": "half-naked",
+   "start": 6.92,
+   "end": 7.48
+  },
+  {
+   "text": "characters",
+   "start": 7.48,
+   "end": 8.08
+  },
+  {
+   "text": "himself...",
+   "start": 8.08,
+   "end": 8.56
+  },
+  {
+   "text": "and",
+   "start": 8.56,
+   "end": 8.8
+  },
+  {
+   "text": "still",
+   "start": 8.8,
+   "end": 9.24
+  },
+  {
+   "text": "got",
+   "start": 9.24,
+   "end": 9.44
+  },
+  {
+   "text": "a",
+   "start": 9.44,
+   "end": 9.56
+  },
+  {
+   "text": "strike.",
+   "start": 9.56,
+   "end": 10.0
+  },
+  {
+   "text": "His",
+   "start": 10.0,
+   "end": 10.2
+  },
+  {
+   "text": "stream",
+   "start": 10.2,
+   "end": 10.52
+  },
+  {
+   "text": "went",
+   "start": 10.52,
+   "end": 10.8
+  },
+  {
+   "text": "dark.",
+   "start": 10.8,
+   "end": 11.2
+  },
+  {
+   "text": "Others",
+   "start": 11.2,
+   "end": 11.6
+  },
+  {
+   "text": "had",
+   "start": 11.6,
+   "end": 11.76
+  },
+  {
+   "text": "their",
+   "start": 11.76,
+   "end": 11.92
+  },
+  {
+   "text": "streams",
+   "start": 11.92,
+   "end": 12.32
+  },
+  {
+   "text": "shut",
+   "start": 12.32,
+   "end": 12.6
+  },
+  {
+   "text": "down.",
+   "start": 12.6,
+   "end": 13.12
+  },
+  {
+   "text": "Videos",
+   "start": 13.12,
+   "end": 13.64
+  },
+  {
+   "text": "deleted.",
+   "start": 13.64,
+   "end": 14.16
+  },
+  {
+   "text": "Then",
+   "start": 14.16,
+   "end": 14.4
+  },
+  {
+   "text": "YouTube",
+   "start": 14.4,
+   "end": 14.96
+  },
+  {
+   "text": "posted",
+   "start": 14.96,
+   "end": 15.52
+  },
+  {
+   "text": "this:",
+   "start": 15.52,
+   "end": 16.0
+  },
+  {
+   "text": "\"Some",
+   "start": 16.0,
+   "end": 16.4
+  },
+  {
+   "text": "GTA",
+   "start": 16.4,
+   "end": 16.76
+  },
+  {
+   "text": "6",
+   "start": 16.76,
+   "end": 17.04
+  },
+  {
+   "text": "gameplay",
+   "start": 17.04,
+   "end": 17.56
+  },
+  {
+   "text": "may",
+   "start": 17.56,
+   "end": 17.76
+  },
+  {
+   "text": "not",
+   "start": 17.76,
+   "end": 17.92
+  },
+  {
+   "text": "be",
+   "start": 17.92,
+   "end": 18.08
+  },
+  {
+   "text": "suitable",
+   "start": 18.08,
+   "end": 18.52
+  },
+  {
+   "text": "for",
+   "start": 18.52,
+   "end": 18.64
+  },
+  {
+   "text": "YouTube.\"",
+   "start": 18.64,
+   "end": 19.12
+  },
+  {
+   "text": "Channels",
+   "start": 19.12,
+   "end": 19.72
+  },
+  {
+   "text": "could",
+   "start": 19.72,
+   "end": 19.92
+  },
+  {
+   "text": "be",
+   "start": 19.92,
+   "end": 20.28
+  },
+  {
+   "text": "deleted.",
+   "start": 20.28,
+   "end": 20.64
+  },
+  {
+   "text": "But",
+   "start": 20.64,
+   "end": 20.88
+  },
+  {
+   "text": "then...",
+   "start": 20.88,
+   "end": 21.28
+  },
+  {
+   "text": "they",
+   "start": 21.28,
+   "end": 21.62
+  },
+  {
+   "text": "deleted",
+   "start": 21.62,
+   "end": 21.96
+  },
+  {
+   "text": "the",
+   "start": 21.96,
+   "end": 22.08
+  },
+  {
+   "text": "post.",
+   "start": 22.08,
+   "end": 22.6
+  },
+  {
+   "text": "So",
+   "start": 22.6,
+   "end": 22.96
+  },
+  {
+   "text": "if",
+   "start": 22.96,
+   "end": 23.16
+  },
+  {
+   "text": "you",
+   "start": 23.16,
+   "end": 23.5
+  },
+  {
+   "text": "upload",
+   "start": 23.5,
+   "end": 23.84
+  },
+  {
+   "text": "GTA",
+   "start": 23.84,
+   "end": 24.24
+  },
+  {
+   "text": "6,",
+   "start": 24.24,
+   "end": 24.52
+  },
+  {
+   "text": "mark",
+   "start": 24.52,
+   "end": 24.8
+  },
+  {
+   "text": "it",
+   "start": 24.8,
+   "end": 25.08
+  },
+  {
+   "text": "eighteen-plus...",
+   "start": 25.08,
+   "end": 25.98
+  },
+  {
+   "text": "and",
+   "start": 26.08,
+   "end": 26.333
+  },
+  {
+   "text": "skip",
+   "start": 26.333,
+   "end": 26.587
+  },
+  {
+   "text": "the",
+   "start": 26.587,
+   "end": 26.84
+  },
+  {
+   "text": "strip",
+   "start": 26.84,
+   "end": 27.12
+  },
+  {
+   "text": "club.",
+   "start": 27.12,
+   "end": 27.44
+  },
+  {
+   "text": "Fair...",
+   "start": 27.44,
+   "end": 27.84
+  },
+  {
+   "text": "or",
+   "start": 27.84,
+   "end": 28.16
+  },
+  {
+   "text": "ridiculous?",
+   "start": 28.16,
+   "end": 28.96
+  },
+  {
+   "text": "FAIR",
+   "start": 28.96,
+   "end": 29.36
+  },
+  {
+   "text": "or",
+   "start": 29.36,
+   "end": 29.6
+  },
+  {
+   "text": "RIDICULOUS.",
+   "start": 29.6,
+   "end": 30.2
+  }
+ ]
+}
