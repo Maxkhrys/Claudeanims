@@ -28,6 +28,7 @@ import { PC_PORT_FRAMES, GTA6PcPort, pcPortSchema } from "./shorts/GTA6PcPort";
 import { PHOTO_BAN_FRAMES, GTA6PhotoBan, photoBanSchema } from "./shorts/GTA6PhotoBan";
 import { BAN_PART2_FRAMES, GTA6BanPart2, banPart2Schema } from "./shorts/GTA6BanPart2";
 import { ROCKSTAR_LEAKERS_FRAMES, RockstarLeakers, rockstarLeakersSchema } from "./longform/rockstar/RockstarLeakers";
+import { RSA_LONGFORM_FRAMES, RsaLongform, rsaLongformSchema } from "./longform/rsa/RsaLongform";
 import { SHORT_CYBERLEAK_FRAMES, ShortCyberleak, shortCyberleakSchema } from "./shorts/ShortCyberleak";
 import { SHORT_H, SHORT_LAPSUS1_FRAMES, SHORT_W, ShortLapsus1, shortLapsus1Schema } from "./shorts/ShortLapsus1";
 import { Thumbnail, ThumbnailAlphaBayBright, ThumbnailLapsus, ThumbnailLapsusB, ThumbnailLapsusBright, ThumbnailLapsusC, ThumbnailSilkRoadBright, VerticalCover, VerticalCoverAlphaBay, VerticalCoverLapsus, thumbnailSchema } from "./video2/Thumbnail";
@@ -332,6 +333,16 @@ export const RemotionRoot: React.FC = () => {
         height={VIDEO.height}
         fps={VIDEO.fps}
         durationInFrames={ROCKSTAR_LEAKERS_FRAMES}
+      />
+      <Composition
+        id="RSA-2048-YT"
+        component={RsaLongform}
+        schema={rsaLongformSchema}
+        defaultProps={{ showCaptions: true }}
+        width={VIDEO.width}
+        height={VIDEO.height}
+        fps={VIDEO.fps}
+        durationInFrames={RSA_LONGFORM_FRAMES}
       />
       <Composition
         id="GTA6-Ban-Part2"
